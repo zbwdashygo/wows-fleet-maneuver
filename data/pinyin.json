@@ -1,0 +1,1322 @@
+{
+  "PFSB111": [
+    "zuguo",
+    "zg"
+  ],
+  "PGSB111": [
+    "hannuowei",
+    "hnw"
+  ],
+  "PISB011": [
+    "chenjianzhe",
+    "cjz"
+  ],
+  "PJSB111": [
+    "samo",
+    "sm"
+  ],
+  "PRSB111": [
+    "wushakefushangjiang",
+    "wskfsj"
+  ],
+  "PBSB111": [
+    "huimie",
+    "hm"
+  ],
+  "PASB111": [
+    "mianyin",
+    "my"
+  ],
+  "PUSB710": [
+    "wuzu",
+    "wz"
+  ],
+  "PWSB010": [
+    "tuoer",
+    "te"
+  ],
+  "PFSB110": [
+    "gongheguo",
+    "ghg"
+  ],
+  "PFSB510": [
+    "bogendi",
+    "bgd"
+  ],
+  "PGSB110": [
+    "daxuandihou",
+    "dxdh"
+  ],
+  "PGSB210": [
+    "shilifen",
+    "slf"
+  ],
+  "PGSB310": [
+    "pulushi",
+    "pls"
+  ],
+  "PGSB610": [
+    "meikelunbao",
+    "mklb"
+  ],
+  "PGSB930": [
+    "feng·zukehuofu",
+    "fzkhf"
+  ],
+  "PISB110": [
+    "kelisituofu·gelunbu",
+    "klstfglb"
+  ],
+  "PISB510": [
+    "lujieluo·di·laoliya",
+    "ljldlly"
+  ],
+  "PISB710": [
+    "xixili",
+    "xxl"
+  ],
+  "PISB720": [
+    "lvbojue",
+    "lbj"
+  ],
+  "PISB810": [
+    "heisefengbao",
+    "hsfb"
+  ],
+  "PJSB018": [
+    "dahe",
+    "dh"
+  ],
+  "PJSB210": [
+    "fenghou",
+    "fh"
+  ],
+  "PJSB510": [
+    "fudao",
+    "fd"
+  ],
+  "PJSB700": [
+    "ARP Yamato",
+    "arpyamato"
+  ],
+  "PJSB710": [
+    "dahe·kui",
+    "dhk"
+  ],
+  "PJSB720": [
+    "anyi",
+    "ay"
+  ],
+  "PJSB730": [
+    "yuanli",
+    "yl"
+  ],
+  "PJSB910": [
+    "jinseyuanli",
+    "jsyl"
+  ],
+  "PJSB920": [
+    "jinseanyi",
+    "jsay"
+  ],
+  "PHSB710": [
+    "weilianyishi",
+    "wlys"
+  ],
+  "PVSB010": [
+    "ziyou",
+    "zy"
+  ],
+  "PVSB710": [
+    "jiuyueqiri",
+    "jyqr"
+  ],
+  "PRSB110": [
+    "kelimulin",
+    "klml"
+  ],
+  "PRSB510": [
+    "guangrong",
+    "gr"
+  ],
+  "PRSB710": [
+    "xiboliya",
+    "xbly"
+  ],
+  "PRSB720": [
+    "gutu",
+    "gt"
+  ],
+  "PRSB910": [
+    "jinsegutu",
+    "jsgt"
+  ],
+  "PBSB110": [
+    "zhengfuzhe",
+    "zfz"
+  ],
+  "PBSB210": [
+    "shengwensente",
+    "swst"
+  ],
+  "PBSB510": [
+    "leishen",
+    "ls"
+  ],
+  "PBSB610": [
+    "wubi",
+    "wb"
+  ],
+  "PBSB920": [
+    "zhengfuzheCLR",
+    "zfzclr"
+  ],
+  "PASB017": [
+    "mengdana",
+    "mdn"
+  ],
+  "PASB110": [
+    "fumengte",
+    "fmt"
+  ],
+  "PASB210": [
+    "luyisianna",
+    "lysan"
+  ],
+  "PASB510": [
+    "ehaie",
+    "ehe"
+  ],
+  "PASB720": [
+    "luodedao",
+    "ldd"
+  ],
+  "PASB730": [
+    "weisikangxing",
+    "wskx"
+  ],
+  "PASB740": [
+    "xinzexi",
+    "xzx"
+  ],
+  "PASB820": [
+    "BAmengdana",
+    "bamdn"
+  ],
+  "PASB930": [
+    "luodedaoB",
+    "lddb"
+  ],
+  "PASB940": [
+    "jinseweisikangxing",
+    "jswskx"
+  ],
+  "PASB950": [
+    "xinzexi·zhanzhu",
+    "xzxzz"
+  ],
+  "PWSB019": [
+    "gusitafudadi",
+    "gstfdd"
+  ],
+  "PWSB509": [
+    "kaershisishi·yuehan",
+    "kesssyh"
+  ],
+  "PWSB719": [
+    "niaoerde",
+    "naed"
+  ],
+  "PWSB909": [
+    "kaershisishi·yuehanB",
+    "kesssyhb"
+  ],
+  "PFSB109": [
+    "aersasi",
+    "aess"
+  ],
+  "PFSB518": [
+    "rang·baer",
+    "rbe"
+  ],
+  "PFSB599": [
+    "rang·baerB",
+    "rbeb"
+  ],
+  "PFSB709": [
+    "luxiyong",
+    "lxy"
+  ],
+  "PGSB109": [
+    "feiteliedadi",
+    "ftldd"
+  ],
+  "PGSB209": [
+    "lupuleixiteqinwang",
+    "lplxtqw"
+  ],
+  "PGSB509": [
+    "bomeilaniya",
+    "bmlny"
+  ],
+  "PGSB599": [
+    "bomeilaniyaB",
+    "bmlnyb"
+  ],
+  "PGSB719": [
+    "fulidelixi·kaer",
+    "fldlxke"
+  ],
+  "PISB109": [
+    "leibantuo",
+    "lbt"
+  ],
+  "PISB509": [
+    "makeboluo",
+    "mkbl"
+  ],
+  "PISB519": [
+    "zhusaipei·weierdi",
+    "zspwed"
+  ],
+  "PISB709": [
+    "baifuzhang",
+    "bfz"
+  ],
+  "PISB719": [
+    "fubaifuzhang",
+    "fbfz"
+  ],
+  "PISB909": [
+    "ALmakeboluo",
+    "almkbl"
+  ],
+  "PJSB021": [
+    "chuyun",
+    "cy"
+  ],
+  "PJSB209": [
+    "andatailiang",
+    "adtl"
+  ],
+  "PJSB509": [
+    "wucang",
+    "wc"
+  ],
+  "PJSB519": [
+    "feiqian",
+    "fq"
+  ],
+  "PJSB529": [
+    "shijian",
+    "sj"
+  ],
+  "PJSB539": [
+    "dashan",
+    "ds"
+  ],
+  "PJSB549": [
+    "jian",
+    "j"
+  ],
+  "PJSB559": [
+    "shijianB",
+    "sjb"
+  ],
+  "PVSB019": [
+    "andisi",
+    "ads"
+  ],
+  "PVSB719": [
+    "waerpalaisuo",
+    "wepls"
+  ],
+  "PZSB509": [
+    "bajie",
+    "bj"
+  ],
+  "PZSB519": [
+    "wujing",
+    "wj"
+  ],
+  "PZSB529": [
+    "zaizhi",
+    "zz"
+  ],
+  "PZSB539": [
+    "louchuan",
+    "lc"
+  ],
+  "PZSB708": [
+    "xuanwu",
+    "xw"
+  ],
+  "PZSB709": [
+    "taihang",
+    "tx"
+  ],
+  "PZSB719": [
+    "yimeng",
+    "ym"
+  ],
+  "PZSB909": [
+    "Xuan Ming",
+    "xuanming"
+  ],
+  "PRSB109": [
+    "sulian",
+    "sl"
+  ],
+  "PRSB509": [
+    "nawalin",
+    "nwl"
+  ],
+  "PRSB709": [
+    "ALsuweiailuoxiya",
+    "alswalxy"
+  ],
+  "PRSB719": [
+    "ziyoushuguang",
+    "zysg"
+  ],
+  "PRSB739": [
+    "suweiailuoxiya",
+    "swalxy"
+  ],
+  "PRSB819": [
+    "BA Hovercraft",
+    "bahovercraft"
+  ],
+  "PRSB909": [
+    "matajia",
+    "mtj"
+  ],
+  "PSSB709": [
+    "shengjie",
+    "sj"
+  ],
+  "PSSB719": [
+    "weiduoliya",
+    "wdly"
+  ],
+  "PSSB919": [
+    "weiduoliyaB",
+    "wdlyb"
+  ],
+  "PBSB109": [
+    "shi",
+    "s"
+  ],
+  "PBSB209": [
+    "dengken",
+    "dk"
+  ],
+  "PBSB509": [
+    "maerboluo",
+    "mebl"
+  ],
+  "PBSB609": [
+    "xinghongleiting",
+    "xhlt"
+  ],
+  "PBSB909": [
+    "maerboluoB",
+    "meblb"
+  ],
+  "PASB018": [
+    "yiahua",
+    "yah"
+  ],
+  "PASB109": [
+    "mingnisuda",
+    "mnsd"
+  ],
+  "PASB209": [
+    "telahua",
+    "tlh"
+  ],
+  "PASB509": [
+    "misuli",
+    "msl"
+  ],
+  "PASB519": [
+    "qiershazhi",
+    "qesz"
+  ],
+  "PASB539": [
+    "yilinuoyi",
+    "ylny"
+  ],
+  "PASB599": [
+    "qiershazhiB",
+    "qeszb"
+  ],
+  "PASB719": [
+    "yindianna",
+    "ydan"
+  ],
+  "PASB729": [
+    "zuozhiya",
+    "zzy"
+  ],
+  "PASB889": [
+    "ALqiershazhi",
+    "alqesz"
+  ],
+  "PASB909": [
+    "niaoxiao",
+    "nx"
+  ],
+  "PWSB018": [
+    "zhongzhi",
+    "zz"
+  ],
+  "PWSB718": [
+    "tuergute·leiyisi",
+    "tegtlys"
+  ],
+  "PFSB108": [
+    "lisailiu",
+    "lsl"
+  ],
+  "PFSB508": [
+    "jiasikenie",
+    "jskn"
+  ],
+  "PFSB528": [
+    "xiangbin",
+    "xb"
+  ],
+  "PFSB538": [
+    "fulandeer",
+    "flde"
+  ],
+  "PFSB548": [
+    "pikadi",
+    "pkd"
+  ],
+  "PFSB908": [
+    "ALlisailiu",
+    "allsl"
+  ],
+  "PFSB918": [
+    "fulandeerB",
+    "fldeb"
+  ],
+  "PFSB928": [
+    "jiye",
+    "jy"
+  ],
+  "PGSB002": [
+    "tierpici",
+    "tepc"
+  ],
+  "PGSB108": [
+    "bisimai",
+    "bsm"
+  ],
+  "PGSB208": [
+    "qiteng",
+    "qt"
+  ],
+  "PGSB508": [
+    "aoding",
+    "ad"
+  ],
+  "PGSB518": [
+    "bolandengbao",
+    "bldb"
+  ],
+  "PGSB528": [
+    "anhaerte",
+    "ahet"
+  ],
+  "PGSB538": [
+    "bolandengbaoB",
+    "bldbb"
+  ],
+  "PGSB598": [
+    "tierpiciB",
+    "tepcb"
+  ],
+  "PGSB708": [
+    "bisimai41",
+    "bsm41"
+  ],
+  "PGSB818": [
+    "BAtierpici",
+    "batepc"
+  ],
+  "PGSB898": [
+    "ALbisimai",
+    "albsm"
+  ],
+  "PGSB908": [
+    "waenxin",
+    "wex"
+  ],
+  "PGSB928": [
+    "tiexuezaixiang",
+    "txzx"
+  ],
+  "PISB108": [
+    "weituoliao·weineituo",
+    "wtlawnt"
+  ],
+  "PISB508": [
+    "luoma",
+    "lm"
+  ],
+  "PISB708": [
+    "ALlituoliao",
+    "alltla"
+  ],
+  "PISB718": [
+    "makantuoniao·kelongna",
+    "mktnakln"
+  ],
+  "PISB818": [
+    "BA Binah",
+    "babinah"
+  ],
+  "PISB908": [
+    "yonghengluoma",
+    "yhlm"
+  ],
+  "PJSB013": [
+    "tiancheng",
+    "tc"
+  ],
+  "PJSB208": [
+    "gongzhang",
+    "gz"
+  ],
+  "PJSB508": [
+    "jiyi",
+    "jy"
+  ],
+  "PJSB878": [
+    "Ignis Purgatio",
+    "ignispurgatio"
+  ],
+  "PJSB888": [
+    "Ragnarok",
+    "ragnarok"
+  ],
+  "PVSB018": [
+    "yipilanjia",
+    "yplj"
+  ],
+  "PVSB508": [
+    "daxiyang",
+    "dxy"
+  ],
+  "PRSB108": [
+    "fuladiwosituoke",
+    "fldwstk"
+  ],
+  "PRSB518": [
+    "liening",
+    "ln"
+  ],
+  "PRSB528": [
+    "boluojinuo",
+    "bljn"
+  ],
+  "PBSB108": [
+    "junzhu",
+    "jz"
+  ],
+  "PBSB208": [
+    "huoke",
+    "hk"
+  ],
+  "PBSB508": [
+    "qianwei",
+    "qw"
+  ],
+  "PBSB708": [
+    "weiershiqinwang",
+    "wesqw"
+  ],
+  "PBSB908": [
+    "buquqinwang",
+    "bqqw"
+  ],
+  "PBSB918": [
+    "beichen",
+    "bc"
+  ],
+  "PASB012": [
+    "beikaluolaina",
+    "bklln"
+  ],
+  "PASB108": [
+    "kansasi",
+    "kss"
+  ],
+  "PASB208": [
+    "neibulasijia",
+    "nblsj"
+  ],
+  "PASB508": [
+    "alabama",
+    "albm"
+  ],
+  "PASB518": [
+    "masazhusai",
+    "mszs"
+  ],
+  "PASB528": [
+    "alabamaVL",
+    "albmvl"
+  ],
+  "PASB538": [
+    "xingzuo",
+    "xz"
+  ],
+  "PASB598": [
+    "masazhusaiB",
+    "mszsb"
+  ],
+  "PASB708": [
+    "alabamaST",
+    "albmst"
+  ],
+  "PASB718": [
+    "tiannaxi",
+    "tnx"
+  ],
+  "PASB808": [
+    "beikaluolainaCLR",
+    "bkllnclr"
+  ],
+  "PASB818": [
+    "alabamaB",
+    "albmb"
+  ],
+  "PASB908": [
+    "kaipo",
+    "kp"
+  ],
+  "PASB918": [
+    "ALmasazhusai",
+    "almszs"
+  ],
+  "PUSB507": [
+    "yukong",
+    "yk"
+  ],
+  "PWSB017": [
+    "xiesi",
+    "xes"
+  ],
+  "PWSB707": [
+    "lugedunumu",
+    "lgdnm"
+  ],
+  "PFSB107": [
+    "liang",
+    "la"
+  ],
+  "PFSB507": [
+    "sitelasibao",
+    "stlsb"
+  ],
+  "PGSB107": [
+    "genaisennao",
+    "gnsn"
+  ],
+  "PGSB207": [
+    "haiyinlixiqinwang",
+    "hylxqw"
+  ],
+  "PGSB507": [
+    "shaenhuosite",
+    "sehst"
+  ],
+  "PGSB517": [
+    "ALhaiyinlixiqinwang",
+    "alhylxqw"
+  ],
+  "PGSB597": [
+    "shaenhuositeB",
+    "sehstb"
+  ],
+  "PGSB717": [
+    "shaenhuosite43",
+    "sehst43"
+  ],
+  "PISB107": [
+    "fulangqiesike·kalaqiaoluo",
+    "flqskklql"
+  ],
+  "PJSB010": [
+    "changmen",
+    "cm"
+  ],
+  "PJSB507": [
+    "aiying",
+    "ay"
+  ],
+  "PJSB517": [
+    "rixiang",
+    "rx"
+  ],
+  "PZSB707": [
+    "tengshe",
+    "ts"
+  ],
+  "PRSB107": [
+    "xinuopu",
+    "xnp"
+  ],
+  "PRSB508": [
+    "boertawa",
+    "betw"
+  ],
+  "PRSB717": [
+    "aerhangeersike",
+    "aehgesk"
+  ],
+  "PBSB107": [
+    "yingwangqiaozhiwushi",
+    "ywqzws"
+  ],
+  "PBSB207": [
+    "luke",
+    "lk"
+  ],
+  "PBSB507": [
+    "hude",
+    "hd"
+  ],
+  "PBSB517": [
+    "naerxun",
+    "nex"
+  ],
+  "PBSB527": [
+    "yuekegongjue",
+    "ykgj"
+  ],
+  "PBSB537": [
+    "kelinwude",
+    "klwd"
+  ],
+  "PBSB547": [
+    "shengwang44",
+    "sw44"
+  ],
+  "PBSB717": [
+    "luodeni",
+    "ldn"
+  ],
+  "PBSB737": [
+    "junquan",
+    "jq"
+  ],
+  "PBSB747": [
+    "danu",
+    "dn"
+  ],
+  "PASB008": [
+    "keluoladuo",
+    "klld"
+  ],
+  "PASB517": [
+    "fuluolida",
+    "flld"
+  ],
+  "PASB527": [
+    "xifujiniya44",
+    "xfjny44"
+  ],
+  "PASB707": [
+    "jialifuniya",
+    "jlfny"
+  ],
+  "PWSB016": [
+    "laodong",
+    "ld"
+  ],
+  "PFSB106": [
+    "nuomandi",
+    "nmd"
+  ],
+  "PFSB506": [
+    "dunkeerke",
+    "dkek"
+  ],
+  "PFSB596": [
+    "dunkeerkeB",
+    "dkekb"
+  ],
+  "PGSB106": [
+    "bafaliya",
+    "bfly"
+  ],
+  "PGSB206": [
+    "makensen",
+    "mks"
+  ],
+  "PGSB506": [
+    "aiteer·fulidelixiqinwang",
+    "atefldlxqw"
+  ],
+  "PISB106": [
+    "andelieya·duoliya",
+    "adlydly"
+  ],
+  "PJSB006": [
+    "fusang",
+    "fs"
+  ],
+  "PJSB506": [
+    "luao",
+    "la"
+  ],
+  "PJSB526": [
+    "yishi",
+    "ys"
+  ],
+  "PRSB106": [
+    "yizimeier",
+    "yzme"
+  ],
+  "PRSB516": [
+    "xinluoxisike",
+    "xlxsk"
+  ],
+  "PBSB002": [
+    "yanzhan",
+    "yz"
+  ],
+  "PBSB106": [
+    "yilishabainvwang",
+    "ylsbnw"
+  ],
+  "PBSB206": [
+    "shengwang",
+    "sw"
+  ],
+  "PBSB526": [
+    "fanji",
+    "fj"
+  ],
+  "PBSB536": [
+    "fanjiB",
+    "fjb"
+  ],
+  "PASB034": [
+    "xinmoxige",
+    "xmxg"
+  ],
+  "PASB506": [
+    "yalisangna",
+    "ylsn"
+  ],
+  "PASB507": [
+    "xifujiniya41",
+    "xfjny41"
+  ],
+  "PWSB015": [
+    "tegetehuofu",
+    "tgthf"
+  ],
+  "PWSB504": [
+    "lianheliliang",
+    "lhll"
+  ],
+  "PFSB105": [
+    "bulietani",
+    "bltn"
+  ],
+  "PGSB105": [
+    "guowang",
+    "gw"
+  ],
+  "PGSB205": [
+    "defulingeer",
+    "dflge"
+  ],
+  "PISB105": [
+    "jiafuerbojue",
+    "jfebj"
+  ],
+  "PISB505": [
+    "youliwusi-kaisa",
+    "ylwsks"
+  ],
+  "PJSB007": [
+    "jingang",
+    "jg"
+  ],
+  "PJSB705": [
+    "ARP Kongō",
+    "arpkong"
+  ],
+  "PJSB706": [
+    "ARP Kirishima",
+    "arpkirishima"
+  ],
+  "PJSB707": [
+    "ARP Haruna",
+    "arpharuna"
+  ],
+  "PJSB708": [
+    "ARP Hiei",
+    "arphiei"
+  ],
+  "PJSB715": [
+    "HSFbirui",
+    "hsfbr"
+  ],
+  "PVSB505": [
+    "liyuereneilu",
+    "lyrnl"
+  ],
+  "PRSB105": [
+    "bidedadi",
+    "bddd"
+  ],
+  "PRSB505": [
+    "shiyuegeming",
+    "sygm"
+  ],
+  "PBSB105": [
+    "tiegongjue",
+    "tgj"
+  ],
+  "PBSB205": [
+    "hu",
+    "h"
+  ],
+  "PBSB505": [
+    "ajinkuer",
+    "ajke"
+  ],
+  "PASB006": [
+    "niuyue",
+    "ny"
+  ],
+  "PASB505": [
+    "ekelahema",
+    "eklhm"
+  ],
+  "PASB705": [
+    "dekesasi",
+    "dkss"
+  ],
+  "PWSB014": [
+    "yawoshi·sailimusudan",
+    "ywsslmsd"
+  ],
+  "PFSB104": [
+    "guba",
+    "gb"
+  ],
+  "PGSB104": [
+    "kaisa",
+    "ks"
+  ],
+  "PGSB204": [
+    "maoqi",
+    "mq"
+  ],
+  "PISB104": [
+    "danding·aligeyiqieli",
+    "ddalgyql"
+  ],
+  "PJSB003": [
+    "miaoyi",
+    "my"
+  ],
+  "PJSB008": [
+    "shichui",
+    "sc"
+  ],
+  "PRSB001": [
+    "shahuangnigulayishi",
+    "shnglys"
+  ],
+  "PRSB104": [
+    "gangute",
+    "ggt"
+  ],
+  "PBSB104": [
+    "eliweng",
+    "elw"
+  ],
+  "PBSB204": [
+    "malinvwang",
+    "mlnw"
+  ],
+  "PASB004": [
+    "huaieming",
+    "hem"
+  ],
+  "PASB013": [
+    "akenseB",
+    "aksb"
+  ],
+  "PFSB103": [
+    "dulunni",
+    "dln"
+  ],
+  "PGSB103": [
+    "nasao",
+    "ns"
+  ],
+  "PGSB203": [
+    "feng·de·tanen",
+    "fdte"
+  ],
+  "PGSB503": [
+    "aerboteguowang",
+    "aebtgw"
+  ],
+  "PJSB001": [
+    "henei",
+    "hn"
+  ],
+  "PRSB103": [
+    "suwoluofugongjue",
+    "swlfgj"
+  ],
+  "PBSB103": [
+    "baileiluofeng",
+    "bllf"
+  ],
+  "PBSB203": [
+    "bujuan",
+    "bj"
+  ],
+  "PBSB503": [
+    "wuwei",
+    "ww"
+  ],
+  "PASB001": [
+    "nankaluolaina",
+    "nklln"
+  ],
+  "PJSB011": [
+    "sanli",
+    "sl"
+  ],
+  "PBSB810": [
+    "kanbolan",
+    "kbl"
+  ],
+  "PVSB718": [
+    "deaoduoluoyuanshuai",
+    "dadlys"
+  ],
+  "PHSB017": [
+    "aigemengtebojue",
+    "agmtbj"
+  ],
+  "PGSB920": [
+    "shilifen",
+    "slf"
+  ],
+  "PASB920": [
+    "mengdana2",
+    "mdn2"
+  ],
+  "PZSB710": [
+    "jiuhua",
+    "jh"
+  ],
+  "PVSB720": [
+    "peileisi·jiaxitua",
+    "plsjxta"
+  ],
+  "PFSB909": [
+    "anheiliulangzhe",
+    "ahllz"
+  ],
+  "PGSB918": [
+    "haixiao",
+    "hx"
+  ],
+  "PRSB818": [
+    "boluojinuoTE",
+    "bljnte"
+  ],
+  "PJSB719": [
+    "wuzun",
+    "wz"
+  ],
+  "PASB710": [
+    "eleigang",
+    "elg"
+  ],
+  "PGSB828": [
+    "aodingTE",
+    "adte"
+  ],
+  "PHSB016": [
+    "daqigai",
+    "dqg"
+  ],
+  "PRSB729": [
+    "gonghe",
+    "gh"
+  ],
+  "PHSB019": [
+    "dujiaoshou",
+    "djs"
+  ],
+  "PHSB018": [
+    "maoliciqinwang",
+    "mlcqw"
+  ],
+  "PSSB710": [
+    "rongguang",
+    "rg"
+  ],
+  "PGSB989": [
+    "xijisimengdeqinwang",
+    "xjsmdqw"
+  ],
+  "PASB998": [
+    "beikaluolaina2",
+    "bklln2"
+  ],
+  "PASB899": [
+    "zhiyuanzhezhizhou",
+    "zyzzz"
+  ],
+  "PASB919": [
+    "yiahua2",
+    "yah2"
+  ],
+  "PVSB990": [
+    "haijunzhunjiang",
+    "hjzj"
+  ],
+  "PHSB010": [
+    "haishen",
+    "hs"
+  ],
+  "PASB997": [
+    "keluoladuo2",
+    "klld2"
+  ],
+  "PASB990": [
+    "youta",
+    "yt"
+  ],
+  "PISB990": [
+    "yameiruige·weisipuqi",
+    "ymrgwspq"
+  ],
+  "PASS210": [
+    "balaozhen",
+    "blz"
+  ],
+  "PASS510": [
+    "maosha",
+    "ms"
+  ],
+  "PASS710": [
+    "sheshuiyu",
+    "ssy"
+  ],
+  "PBSS110": [
+    "lianjia",
+    "lj"
+  ],
+  "PBSS710": [
+    "haibao",
+    "hb"
+  ],
+  "PGSS210": [
+    "U-2501",
+    "u2501"
+  ],
+  "PGSS510": [
+    "U-4501",
+    "u4501"
+  ],
+  "PHSS710": [
+    "jinqiangyu",
+    "jqy"
+  ],
+  "PISS110": [
+    "piyeteluo·kaerwei",
+    "pytlkew"
+  ],
+  "PJSS720": [
+    "I-56 '44",
+    "i5644"
+  ],
+  "PJSS820": [
+    "BA Arona's Whale",
+    "baaronaswhale"
+  ],
+  "PRSS110": [
+    "K-1",
+    "k1"
+  ],
+  "PWSS710": [
+    "xiangying",
+    "xy"
+  ],
+  "PASS208": [
+    "guiyu",
+    "gy"
+  ],
+  "PBSS108": [
+    "qiangjian",
+    "qj"
+  ],
+  "PBSS508": [
+    "lianmeng",
+    "lm"
+  ],
+  "PGSS208": [
+    "U-190",
+    "u190"
+  ],
+  "PISS108": [
+    "piyeteluo·mika",
+    "pytlmk"
+  ],
+  "PJSS518": [
+    "I-56",
+    "i56"
+  ],
+  "PRSS108": [
+    "L-20",
+    "l20"
+  ],
+  "PRSS508": [
+    "S-189",
+    "s189"
+  ],
+  "PASS206": [
+    "moxiangjing",
+    "mxj"
+  ],
+  "PBSS106": [
+    "wendini",
+    "wdn"
+  ],
+  "PGSS206": [
+    "U-69",
+    "u69"
+  ],
+  "PISS106": [
+    "fuka",
+    "fk"
+  ],
+  "PRSS106": [
+    "S-1",
+    "s1"
+  ],
+  "PZSS716": [
+    "xinzhongguo14",
+    "xzg14"
+  ]
+}

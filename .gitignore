@@ -1,0 +1,13 @@
+/.cache/
+/dist/
+/node_modules/
+*.tmp
+*.log
+*.exe
+*.dll
+*.nupkg
+*.user
+*.pdb
+.DS_Store
+Thumbs.db
+__pycache__/

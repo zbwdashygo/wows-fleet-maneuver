@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>战舰机动助手</title><style>/*CSS*/</style>
+<body>
+<div id="root">
+<header><div class="brand"><svg width="39" height="39" viewBox="0 0 48 48" fill="none" stroke="#6aedce" stroke-width="2.3"><circle cx="24" cy="24" r="19"/><path d="M24 1v9m0 28v9M1 24h9m28 0h9"/><path d="m24 9 10 26-10-6-10 6Z" fill="#60dfc1" stroke="none"/><path d="M24 13v13l6 5Z" stroke="none" fill="#1d6070"/></svg>战舰机动助手</div>
+<button id="find" class="quick"><i data-icon="search"></i><span>搜舰名、拼音或编号</span><kbd>Ctrl K</kbd></button>
+<div class="right actions"><button id="star" title="收藏或取消收藏此场景 · Ctrl+D"><i data-icon="star"></i><span>收藏</span></button><button id="saved"><i data-icon="saved"></i>常用场景</button><button id="about" aria-label="操作指南" title="操作指南和数据说明"><i data-icon="help"></i></button></div></header>
+<div id="filters">
+<button class="shipfilter" id="bb" title="搜索战列舰 · Ctrl+1"><i data-icon="bb"></i><span><small>战列舰</small><b id="bbtext"></b></span><i data-icon="search"></i></button>
+<button class="shipfilter" id="ss" title="搜索潜艇 · Ctrl+2"><i data-icon="sub"></i><span><small>潜艇</small><b id="sstext"></b></span><i data-icon="search"></i></button>
+<div class="seg" id="marks"><button id="one">单标</button><button id="two">双标</button></div>
+<div class="seg" id="waves"><button id="front">前管两批</button><button id="tail">甩尾后波</button></div>
+<div class="seg" id="modes"><button id="yes">有损管</button><button id="no">无损管</button></div></div>
+<div id="deck">
+<section class="box" id="bearing">
+<div class="line"><h2>潜艇方位</h2><div id="dialtools"><button id="prev" aria-label="逆时针十度" title="逆时针十度 · ←">−</button><select id="angle" aria-label="方位"></select><button id="next" aria-label="顺时针十度" title="顺时针十度 · →">＋</button></div></div>
+<div id="wheel"><svg id="ring" viewBox="0 0 480 480" role="group" aria-label="点击方位"></svg></div>
+<div id="legend"></div>
+<div id="range"><div class="line"><h2>标记距离 <small>km</small></h2><small id="limit"></small></div><div id="dists"></div></div>
+<div id="note"></div>
+</section>
+<section class="box" id="plan">
+<div class="line"><div id="nameplate"><small id="code"></small><h1 id="title"></h1></div><span id="ready"></span></div>
+<div id="spec"></div>
+<div class="line"><h2>操作时点</h2><small id="sample"></small></div>
+<div id="steps"></div>
+<div id="hud">
+<div class="line"><h2>操作回放</h2><div id="rstate"></div></div>
+<div class="controls">
+<div><div class="line"><small>车钟指令</small><span><b id="speed"></b> 节</span></div><div id="gears" class="bar"></div><div class="rail"><div id="spdbar"></div></div></div>
+<div><div class="line"><small>方向舵令</small><span><b id="head"></b></span></div><div id="helm" class="bar"></div><div class="rail rud"><div id="actual"></div></div></div>
+</div>
+<div id="transport"><button id="play" title="播放 / 暂停 · 空格"></button><button id="reset" title="回到标记时刻"><i data-icon="reset"></i></button><span id="clock">0.0 s</span><input type="range" min="0" max="40" step=".25" value="0" id="time" aria-label="回放时间"><button id="rate" title="更换回放倍速">1×</button></div>
+</div>
+<div id="metrics"></div><button id="compare"></button>
+</section></div>
+<footer><span>战舰世界　·　游戏模拟</span><span id="status"></span><span id="advice">单击操作卡跳转回放　·　← → 调方向　·　↑ ↓ 调距离</span></footer>
+</div>
+<dialog id="modal"><section id="finder"><div id="entry"><i data-icon="search"></i><input id="query" placeholder="中文、拼音首字母、英文或编号" autocomplete="off" spellcheck="false"><button class="close">Esc</button></div>
+<div class="line" id="filterline"><div class="seg" id="type"><button data-kind="all">全部</button><button data-kind="bb">战列舰</button><button data-kind="ss">潜艇</button></div><small id="count"></small></div><div id="matches"></div><div id="keytip">↑ ↓ 选择　　Enter 确认　　Tab 换舰种　　Esc 关闭</div></section>
+<section id="library"><div class="line"><h2>常用场景</h2><button class="close">关闭</button></div><div id="stored"></div></section>
+<section id="manual"><div class="line"><h2>操作指南</h2><button class="close">关闭</button></div><article><h3>快速检索</h3><p>按 Ctrl + K 或 / 搜全库。Ctrl + 1 只搜战列舰，Ctrl + 2 只搜潜艇。支持中文、拼音、首字母、英文、编号与国别等级，例如 mdn、u4501、德系 10级。方向键选中，回车确认。输入时不会切换当前舰艇。</p>
+<h3>选择场景</h3><p>舰艏为 0°。点击圆环或按 ← →，每次改变 10°。按 ↑ ↓ 改距离。上限取游戏射程与标记范围中较小值。正前、正后为侧切 A 或 B，分别指俯视顺时针和逆时针。无固定后管时，甩尾后波不可选。</p>
+<h3>查看操作与回放</h3><p>从标记命中算起，全速中舵开始。点操作卡可跳至相应时点，空格播放或暂停，点倍速可切换。亮色档位表示指令，黄线和黄点表示模拟航速及舵角变化。点击另一种损管情况可直接对照。按 Ctrl + D 收藏整组条件。最近场景、收藏与精算缓存只保存在本机。</p>
+<h3>模拟范围</h3><p>圈色是 3 组条件的预览，选中后按 143 组或 286 组精算，同一扇区的结论可能更新。灰色表示测试的动作没有比保持全速直航少吃雷。蓝色直航可能包含换档。均值用来比较方案，不能当成实战概率或固定口诀。</p>
+<p>在标记距离 ±0.5 km 内每 0.1 km 取样，标前已航 0 至 12 秒，临近边界截短。舰体长宽乘三，标记在舰中，不考虑地形。按简化惯性估计减速和转舵，允许一次换档、一次舵令和一次损管操作。回放取标前已航最多 7.5 秒的示例。无回中指令时保持舵令。</p><p>甩尾假设潜艇按面板半径转半圈，以水面极速的 75% 加起舵延迟来估计。前波与后波的总数、朝向和补标均有变化。模型允许保护结束后补标，不代表实战一定发生。</p>
+<h3>离线数据</h3><p>来自原版《全战列舰机动环形图》。浩舰 WG 0.15.11.0 面板，转向字段沿用 ShipBuilder 15.10.1 近似值。303 条战列舰记录含 276 条常规范围和 27 条额外记录，另有 27 条潜艇记录。相同舰名按编号区分。部分舰艇无法在同一游戏模式相遇。</p>
+</article></section></dialog>
+<div id="toast" hidden></div>
+<script id="raw" type="application/json">/*RAW*/</script><script id="worker" type="text/plain">/*WORKER*/</script><script>/*SEARCH*/</script><script>/*APP*/</script></body></html>
