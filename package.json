@@ -1,6 +1,6 @@
 {
   "name": "wows-fleet-maneuver",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "战舰机动助手 · Offline World of Warships game simulator for Windows",
   "private": true,
   "license": "MIT",
@@ -9,7 +9,7 @@
   },
   "scripts": {
     "build": "node build.cjs",
-    "test": "node build.cjs && node test/search.cjs && node test/simulator.cjs",
+    "test": "node build.cjs && node test/search.cjs && node test/simulator.cjs && node test/scan.cjs",
     "build:windows": "node build.cjs && powershell.exe -NoProfile -File windows/build.ps1"
   }
 }

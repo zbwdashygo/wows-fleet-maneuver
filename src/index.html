@@ -2,8 +2,10 @@
 <body>
 <div id="root">
 <header><div class="brand"><svg width="39" height="39" viewBox="0 0 48 48" fill="none" stroke="#6aedce" stroke-width="2.3"><circle cx="24" cy="24" r="19"/><path d="M24 1v9m0 28v9M1 24h9m28 0h9"/><path d="m24 9 10 26-10-6-10 6Z" fill="#60dfc1" stroke="none"/><path d="M24 13v13l6 5Z" stroke="none" fill="#1d6070"/></svg>战舰机动助手</div>
+<nav class="seg" id="nav"><button id="simple" class="sel">机动速查</button><button id="advanced">高级分析</button></nav>
 <button id="find" class="quick"><i data-icon="search"></i><span>搜舰名、拼音或编号</span><kbd>Ctrl K</kbd></button>
 <div class="right actions"><button id="star" title="收藏或取消收藏此场景 · Ctrl+D"><i data-icon="star"></i><span>收藏</span></button><button id="saved"><i data-icon="saved"></i>常用场景</button><button id="about" aria-label="操作指南" title="操作指南和数据说明"><i data-icon="help"></i></button></div></header>
+/*LOOKUP*/
 <div id="filters">
 <button class="shipfilter" id="bb" title="搜索战列舰 · Ctrl+1"><i data-icon="bb"></i><span><small>战列舰</small><b id="bbtext"></b></span><i data-icon="search"></i></button>
 <button class="shipfilter" id="ss" title="搜索潜艇 · Ctrl+2"><i data-icon="sub"></i><span><small>潜艇</small><b id="sstext"></b></span><i data-icon="search"></i></button>

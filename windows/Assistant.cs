@@ -10,8 +10,8 @@ using Microsoft.Web.WebView2.WinForms;
 [assembly: AssemblyTitle("战舰机动助手")]
 [assembly: AssemblyDescription("战舰世界 · 离线机动图与回放")]
 [assembly: AssemblyProduct("战舰机动助手")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyVersion("2.0.0.0")]
+[assembly: AssemblyFileVersion("2.0.0.0")]
 
 internal static class Program {
     internal const string Title = "战舰机动助手";

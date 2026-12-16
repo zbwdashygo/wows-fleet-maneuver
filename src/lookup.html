@@ -1,0 +1,84 @@
+<main id="lookup">
+  <div class="qfilters">
+    <button class="shipfilter" id="chooseBB">
+      <i data-icon="bb"></i><span><small id="qTier"></small><b id="qName"></b></span
+      ><i data-icon="search"></i>
+    </button>
+    <div class="seg" id="scope">
+      <button data-scope="all">只选战舰</button><button data-scope="group">已知距离和方位</button
+      ><button data-scope="single">指定潜艇</button>
+    </div>
+    <div class="seg" id="qMode"><button id="qYes">有损管</button><button id="qNo">无损管</button></div>
+  </div>
+  <div id="qextra" hidden>
+    <button id="chooseSS"><i data-icon="sub"></i><b id="qSub"></b><i data-icon="search"></i></button>
+    <label
+      >距离
+      <select id="qDist"></select></label
+    ><label
+      >方位
+      <select id="qAngle"></select
+    ></label>
+    <select id="qPing" aria-label="标记">
+      <option value="1">单标</option>
+      <option value="2">双标</option>
+    </select>
+    <select id="qTail" aria-label="波次">
+      <option value="0">前管两批</option>
+      <option value="1">甩尾后波</option>
+    </select>
+  </div>
+  <section id="busyScan" class="box" hidden>
+    <h2 id="busyTitle">正在逐秒推演</h2>
+    <progress id="scanProgress" max="100"></progress><small id="busyInfo"></small
+    ><button id="retry" hidden>重新计算</button>
+  </section>
+  <div id="qResult">
+    <section class="box takeaway">
+      <div class="line"><small id="qTag"></small><button id="rules">怎么读？</button></div>
+      <div id="mainTip" aria-live="polite"></div>
+      <div id="subTip"></div>
+      <div id="qStats"></div>
+      <div id="support"></div>
+      <div id="delayRow">
+        <small id="qDelayTitle"></small>
+        <div id="qDelay"></div>
+      </div>
+      <div class="qActions">
+        <button id="split">分潜艇看</button><button id="detail">缩小范围</button>
+      </div>
+    </section>
+    <section class="box chart">
+      <div class="line">
+        <h2>转舵时间与平均命中数</h2>
+        <button id="qTable">逐秒表格 ↗</button>
+      </div>
+      <div id="lineKeys"></div>
+      <div id="chartArea">
+        <svg id="plot" role="img" aria-label="标记后每秒下达转舵指令的平均命中数，越低越好"></svg>
+      </div>
+      <div id="probe">
+        <div class="line"><b id="probeTime"></b><button id="snap">回到最低点</button></div>
+        <input
+          type="range"
+          min="0"
+          max="24"
+          step="1"
+          value="0"
+          id="scrub"
+          aria-label="标记后转舵秒数"
+        />
+        <div id="readout"></div>
+      </div>
+    </section>
+  </div>
+  <div id="qFoot"><span id="qContext"></span><span>《战舰世界》游戏模拟 · 非实战概率</span></div>
+</main>
+<dialog id="sheet">
+  <div class="line">
+    <h2 id="sheetName"></h2>
+    <button id="dismiss">关闭 ×</button>
+  </div>
+  <div id="sheetBody"></div>
+  <div class="line"><small id="sheetNote"></small><button id="export">导出 CSV</button></div>
+</dialog>

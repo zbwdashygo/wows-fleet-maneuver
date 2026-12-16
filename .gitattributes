@@ -5,3 +5,4 @@ windows/*.ps1 text eol=crlf
 data/results.json linguist-generated=true
 data/rings.json linguist-generated=true
 data/pinyin.json linguist-generated=true
+data/sweeps.json linguist-generated=true

@@ -732,6 +732,8 @@ const Fleet = (() => {
       }
       return { p, sum, max, zero, late, avg: sum / cs.length }
     }
+    // Let the time sweep compare fixed commands on the same game samples.
+    if (detailed === 'score') return test
     const key = (v) =>
       v.sum * 1e6 +
       v.max * 1e4 -

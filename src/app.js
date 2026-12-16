@@ -27,7 +27,9 @@
     icons[s] +
     '</svg>'
   document.querySelectorAll('[data-icon]').forEach((i) => (i.innerHTML = icon(i.dataset.icon)))
-  const { BBS, SUBS, cases, rows, bake, survey, resultCache } = JSON.parse($('raw').textContent),
+  const { BBS, SUBS, cases, rows, bake, survey, resultCache, curves, scanKey } = JSON.parse(
+      $('raw').textContent,
+    ),
     ships = BBS.concat(SUBS),
     byid = Object.fromEntries(ships.map((x) => [x.id, x]))
   const read = (k, d) => {
@@ -124,7 +126,7 @@
   }
   function collect() {
     clearTimeout(saveTimer)
-    remember()
+    if (!lookup.active) remember()
     popup('library')
     const items = (list, kind) =>
       list
@@ -177,7 +179,7 @@
     let k = b.dataset.row
     const x = k === 'default' ? def : (k[0] === 's' ? stars : recent)[+k.slice(1)]
     $('modal').close()
-    change(x)
+    lookup.advanced(x)
   }
   const subIds = new Set(SUBS.map((x) => x.id)),
     kind = (x) => (subIds.has(x.id) ? 'ss' : 'bb')
@@ -275,6 +277,7 @@
     const x = options[i]
     if (!x) return
     $('modal').close()
+    if (lookup.active && kind(x) === 'ss') lookup.scope = 'single'
     change({ [kind(x)]: x.id })
   }
   $('matches').onclick = (e) => {
@@ -299,6 +302,7 @@
     if (e.target.classList.contains('close') || e.target === $('modal')) $('modal').close()
   }
   function keys(e) {
+    if ($('sheet').open) return
     if (e.isComposing || e.keyCode === 229) return
     const k = e.key.toLowerCase()
     if (e.ctrlKey && ['k', '1', '2'].includes(k)) {
@@ -330,10 +334,12 @@
       }
       return
     }
+    if (lookup.active && (e.target.tagName === 'SELECT' || e.target.tagName === 'INPUT')) return
     if (e.ctrlKey || e.metaKey) {
       if (k === 'd') {
         e.preventDefault()
-        favorite()
+        if (lookup.active) toast('进入高级分析后可收藏具体场景')
+        else favorite()
       }
       return
     }
@@ -345,6 +351,7 @@
       e.preventDefault()
       openFind('all', k)
     }
+    if (lookup.active) return
     if (k === ' ') {
       e.preventDefault()
       $('play').click()
@@ -576,12 +583,43 @@
     pause()
     gen++
     state = { ...state, ...fields }
+    const requestedDist = state.dist
     const b = byid[state.bb],
       s = byid[state.ss]
-    if (!s.aft) state.tail = false
-    const max = Math.min(s.range, s.pingRange)
+    const pooled = lookup.active && lookup.scope !== 'single'
+    if (!pooled && !s.aft) state.tail = false
+    const max = pooled
+      ? Math.max(...SUBS.filter((x) => !state.tail || x.aft).map((x) => Math.min(x.range, x.pingRange)))
+      : Math.min(s.range, s.pingRange)
     state.dist = Math.min(max, Math.max(2, state.dist))
-    if (state.dist !== max) state.dist = Math.round(state.dist)
+    if (
+      state.dist !== max &&
+      !(
+        pooled &&
+        SUBS.some((x) => (!state.tail || x.aft) && state.dist === Math.min(x.range, x.pingRange))
+      )
+    )
+      state.dist = Math.round(state.dist)
+    if (lookup.active) {
+      if (requestedDist !== state.dist) toast('已按当前潜艇范围调整为 ' + state.dist + ' km')
+      clearTimeout(saveTimer)
+      clearTimeout(timer)
+      req = null
+      queue = []
+      if (detailWorker) {
+        detailWorker.terminate()
+        detailWorker = null
+        active = ''
+      }
+      if (ringWorker) {
+        ringWorker.terminate()
+        ringWorker = null
+        ringBusy = false
+      }
+      save('state', state)
+      lookup.render(state)
+      return
+    }
     const { dist, ping, angle, mode, tail } = state
     o = { b, s, angle: sym(angle), dist, ping, tail }
     const opts = []
@@ -861,7 +899,27 @@
   $('angle').onchange = (e) => rotate(+e.target.value)
   $('prev').onclick = () => rotate(state.angle - 10)
   $('next').onclick = () => rotate(state.angle + 10)
-  window.addEventListener('pagehide', remember)
+  const lookup = installLookup({
+    $,
+    put,
+    escape,
+    BBS,
+    SUBS,
+    byid,
+    curves,
+    scanKey,
+    read,
+    save,
+    openFind,
+    change,
+    gear,
+    when,
+    popup,
+    toast,
+  })
+  window.addEventListener('pagehide', () => {
+    if (!lookup.active) remember()
+  })
   dial()
   change({})
   ShipSearch.warm(ships)

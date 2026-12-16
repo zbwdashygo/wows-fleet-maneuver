@@ -10,8 +10,16 @@ async function build() {
   const version = fingerprint(ships)
   const valid =
     version === require('./data/presets.json').fingerprint && !process.argv.includes('--no-presets')
+  const scan = read('src/scan.js').replaceAll('\r\n', '\n')
+  const scanHash = require('node:crypto').createHash('sha256').update(scan).digest('hex')
+  const db =
+    valid && fs.existsSync(path.join(__dirname, 'data/sweeps.json')) && require('./data/sweeps.json')
+  const useDB = db && db.fingerprint === version && db.scanHash === scanHash
+  if (!useDB) console.warn('Time curves will run on demand.')
   const raw = {
     ...ships,
+    curves: useDB ? db.index : {},
+    scanKey: version + '.' + scanHash,
     resultCache: 'exact.' + version + (valid ? '.presets' : '.live'),
     survey: valid ? require('./data/rings.json') : {},
     rows: [],
@@ -38,14 +46,15 @@ async function build() {
     serialized(require('./data/pinyin.json')),
   )
   const inject = {
-    CSS: read('src/app.css'),
-    WORKER: read('src/simulator.js'),
-    APP: read('src/app.js'),
+    CSS: read('src/app.css') + '\n' + read('src/lookup.css'),
+    WORKER: read('src/simulator.js') + '\n' + scan,
+    APP: read('src/lookup.js') + '\n' + read('src/app.js'),
+    LOOKUP: read('src/lookup.html'),
     SEARCH: search,
     RAW: serialized(raw),
   }
   const out = read('src/index.html').replace(
-    /\/\*(CSS|WORKER|APP|SEARCH|RAW)\*\//g,
+    /\/\*(CSS|WORKER|APP|SEARCH|RAW|LOOKUP)\*\//g,
     (_, k) => inject[k],
   )
   const dest = path.join(__dirname, 'dist/app.html')
