@@ -2,6 +2,17 @@
 
 《战舰世界》PC 版的非官方离线机动图。输入舰名，选潜艇来向和距离，比较有无损管的操作时点。可直接在浏览器打开，也可编译成 Windows 单文件程序。
 
+## 下载 2.0.0
+
+| 版本 | 使用方法 |
+| --- | --- |
+| [Windows x64 一键安装包](https://github.com/zbwdashygo/wows-fleet-maneuver/releases/download/v2.0.0/FleetManeuver-Setup-2.0.0.exe) | 双击安装到当前用户目录，无需管理员权限。缺少桌面运行环境时，快捷方式会打开离线网页版。 |
+| [免安装包（含离线网页）](https://github.com/zbwdashygo/wows-fleet-maneuver/releases/download/v2.0.0/FleetManeuver-Portable-2.0.0.zip) | 解压后打开 `app.html` 即可使用。Windows x64 也可运行 `FleetManeuver.exe`。 |
+
+Windows 程序未签名。可下载 [SHA-256 校验清单](https://github.com/zbwdashygo/wows-fleet-maneuver/releases/download/v2.0.0/SHA256SUMS.txt) 核对文件，也可查看[版本说明和历史版本](https://github.com/zbwdashygo/wows-fleet-maneuver/releases)。
+
+**第一次使用**，按 Ctrl + 1 输入 `mdn`，选「蒙大拿」，切换损管状态看建议何时起舵。曲线越低，模拟中平均命中的鱼雷越少。建议受来向、距离和模型假设影响，实战结果可能不同。
+
 ![机动速查](docs/lookup.png)
 
 ## 2.0 机动速查
